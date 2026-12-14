@@ -1,0 +1,22 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "A Basic app to deploy",
+  "keywords": [
+    "node", "javascript", "backend", "chai"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yashsahu1628-lab"
+  },
+  "author": "Yash Sahu",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0"
+  }
+}
